@@ -1,3 +1,12 @@
 Providers are Cirro's way of storing, fetching and managing data, including posts, comments and user accounts. In order to be modular and allow for use of more than one database, Cirro supports most databases, through the form of "Providers".  
 
-Each provider follows the CRUD pattern and has a set of functions: `set`, `update`, `delete`, `get` and `find`. Creating a provider and using it is easy as well -- just make a new file, customize it to use the required database as needed, and set Cirro to use it in the config. 
+Each provider follows the CRUD pattern and has a set of functions: `set`, `update`, `delete`, `get` and `find`. Creating a provider and using it is easy as well -- just make a new file, customize it to use the required database as needed, and set Cirro to use it in the config.
+
+## Available providers
+[In-memory](https://github.com/cirroapp/cirro/blob/master/providers/Memory.js) by [ThatTonybo](https://github.com/ThatTonybo] -- Non-persistent, in-memory provider designed to be an __example only__.  
+[RethinkDB](https://github.com/cirroapp/cirro/blob/master/providers/RethinkDB.js) by [ThatTonybo](https://github.com/ThatTonybo] -- A provider for RethinkDB, depends on the `rethinkdbdash` wrapper (`npm i rethinkdbdash`).
+
+## Installing and using providers
+To install a provider, move it from the `/providers` folder to the `/src/providers` folder. Then, in your config, set the `provider` option to the file name of the provider you've just copied in.  
+
+If the provider you're using requires any additional settings (such as port, username, etc.) you can provide them by adding them to the `database` option in the config.
