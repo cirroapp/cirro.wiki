@@ -1,12 +1,10 @@
-<img width="auto" height="32" src="https://i.imgur.com/qUOvxBR.png">   
-
 [Home](https://github.com/cirroapp/cirro/wiki)
 
-## Getting Started
+### Getting Started
 Coming soon
 
-## Guides
+### Guides
 Coming soon
 
-## Reference
+### Reference
 [Providers](https://github.com/cirroapp/cirro/wiki/Providers)
