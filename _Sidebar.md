@@ -1,4 +1,4 @@
-<img width="auto" height="32" src="https://i.imgur.com/TurEtEg.png">  
+<img width="auto" height="32" src="https://imgur.com/a/mHvZ37M">  
 
 [Home](https://github.com/cirroapp/cirro/wiki)
 
