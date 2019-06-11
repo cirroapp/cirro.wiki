@@ -18,4 +18,9 @@ If the provider you're using requires any additional settings (such as port, use
 ## Creating a provider
 If you'd like to create your own provider for Cirro, for personal use or for one that hasn't been made yet, feel free! Take a look at the [in-memory](https://github.com/cirroapp/cirro/blob/master/providers/Memory.js) provider for an example, and modify it as needed.  
 
-To submit your provider to the repository, fork the repo and make a pull request to add it.
+To submit your provider to the repository, fork the repo and make a pull request to add it. All providers that are submitted must:
+- not already exist or have an existing provider for them;
+- follow the existing code style as much as possible;
+- make use of single quotes and semicolons.  
+
+Any submitted providers that do not follow these will be denied.
