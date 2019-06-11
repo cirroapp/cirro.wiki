@@ -1,1 +1,4 @@
-Welcome to the Cirro wiki -- this is a work in progress but will be completed as development goes on.
+## Hello world! 👋
+Welcome to the Cirro wiki. Here you'll find information on everything, including installation, and full references and guides to all parts of the software.  
+
+Need any help? Create an [issue](https://github.com/cirroapp/cirro/issues/new) or [join the Discord server](https://discord.gg/nnpPGRy) and ask away.
