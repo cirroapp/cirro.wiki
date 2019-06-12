@@ -12,3 +12,4 @@ Head back to your admin panel and copy the new HTML line into the `Icon` field o
 
 ## Notes
 - The icon function really just takes whatever HTML you put in and inserts it next to the category/sub-categories name. That means that technically, you can add anything there, including plain text, a Bulma tag or component, or another icon from another service.
+- As they are HTML, `<script>` tags are filtered out. No, as hard as you try, you won't be `alert`ing people.
