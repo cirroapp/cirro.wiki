@@ -8,7 +8,7 @@ Each provider follows the CRUD pattern and has a set of functions: `set`, `has`,
 - [RethinkDB](https://github.com/cirroapp/cirro/blob/master/providers/RethinkDB.js) by [ThatTonybo](https://github.com/ThatTonybo)
   - A provider for RethinkDB, depends on the `rethinkdbdash` wrapper (`npm i rethinkdbdash`), requires `host`, `port` and `db` in the `database` config option.  
 - [MongoDB](https://github.com/cirroapp/cirro/blob/master/providers/MongoDB.js) by [DetectiveHuman](https://github.com/DetectiveHuman)
-  - A provider for RethinkDB, depends on the `mongodb` wrapper (`npm i mongodb`), requires `url` in the `database` config option.  
+  - A provider for MongoDB, depends on the `mongodb` wrapper (`npm i mongodb`), requires `url` in the `database` config option.  
 
 ## Installing and using providers
 To install a provider, move it from the `/providers` folder to the `/src/providers` folder. Then, in your config, set the `provider` option to the file name of the provider you've just copied in.  
